@@ -1,0 +1,10 @@
+{
+  "order": {
+    "id": "PED-001",
+    "customer": "Example Customer",
+    "status": "confirmed",
+    "owner": "Team member responsible",
+    "items": [{ "name": "Example item", "quantity": 1 }],
+    "notes": "Fictional data for documentation only"
+  }
+}
