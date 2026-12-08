@@ -1,0 +1,10 @@
+{
+  "appointment": {
+    "id": "AG-001",
+    "title": "Example appointment",
+    "starts_at": "2026-12-15T14:00:00-03:00",
+    "owner": "Team member responsible",
+    "reminder_minutes_before": 60,
+    "customer": "Example Customer"
+  }
+}
