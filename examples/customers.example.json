@@ -1,0 +1,9 @@
+{
+  "customer": {
+    "id": "CLI-001",
+    "name": "Example Customer",
+    "phone": "+55 21 90000-0000",
+    "notes": "Fictional data for documentation only",
+    "tags": ["new"]
+  }
+}
